@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://martinalvarezservicios.com.ar/sitemap.xml
