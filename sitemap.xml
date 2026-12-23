@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://martinalvarezservicios.com.ar/</loc>
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
-  </url>
+  <url><loc>https://martinalvarezservicios.com.ar/</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/electricidad.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/plomeria.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/aire-acondicionado.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/albanileria.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/reformas.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/maestro-mayor-de-obras.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/mantenimiento.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/empresas.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/consorcios.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/trabajos.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/abonos.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/abonos-pyme-oficina.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/abonos-comercio.html</loc></url>
+  <url><loc>https://martinalvarezservicios.com.ar/abonos-consorcio-multi.html</loc></url>
 </urlset>
